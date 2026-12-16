@@ -1,0 +1,84 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    color: #222;
+}
+
+header {
+    background-color: #263b65;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.blog-container {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.blog-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.blog-card h2 {
+    margin-bottom: 12px;
+    color: #263b65;
+}
+
+.blog-card p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.like-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.like-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #263b65;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.like-btn:hover {
+    background-color: #405d91;
+}
+
+/* Applied when article is liked */
+.like-btn.liked {
+    background-color: #16834b;
+}
+
+.like-count {
+    font-weight: bold;
+    font-size: 17px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #263b65;
+    color: white;
+}
